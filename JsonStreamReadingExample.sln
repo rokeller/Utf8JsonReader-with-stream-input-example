@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JsonStreamReadingExample", "JsonStreamReadingExample.csproj", "{89D983B4-1114-0433-CF79-0BA85F7008BA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{89D983B4-1114-0433-CF79-0BA85F7008BA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{89D983B4-1114-0433-CF79-0BA85F7008BA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{89D983B4-1114-0433-CF79-0BA85F7008BA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{89D983B4-1114-0433-CF79-0BA85F7008BA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {13E5A5AA-49A0-475B-83AD-0AC15A0425D2}
+	EndGlobalSection
+EndGlobal
